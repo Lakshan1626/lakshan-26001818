@@ -1,0 +1,3 @@
+{% load static %}<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}Student records{% endblock %} · ClassList</title><link rel="stylesheet" href="{% static 'students/site.css' %}"></head>
+<body><header class="topbar"><a class="brand" href="{% url 'student_list' %}"><span class="brand-mark">S</span><span>CLASSLIST <small>STUDENT RECORDS</small></span></a><a class="top-link" href="{% url 'student_list' %}">Directory</a><a class="top-add" href="{% url 'student_add' %}">＋ Add student</a></header>{% block content %}{% endblock %}<footer>EXPERIMENT 03 <span>·</span> DJANGO + HTML CRUD <span>·</span> SQLITE</footer></body></html>

@@ -21,7 +21,7 @@ This experiment follows the model, routing, views, and HTML workflow outlined in
 5. Implement ORM-backed views and a `ModelForm` for validation.
 6. Create HTML templates for the directory, add/edit form, and delete confirmation.
 7. Load ten illustrative records and run the development server.
-8. Perform and capture proof of create, read, update, and delete.
+8. Prepare illustrative views of the create, read, update, and delete states.
 
 ## Run locally
 
